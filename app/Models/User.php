@@ -86,7 +86,7 @@ class User extends Authenticatable implements HasLocalePreference, MustVerifyEma
      */
     public function teams(): BelongsToMany
     {
-        return $this->belongsToMany(Team::class, 'team_members', 'user_id', 'team_id')
+        return $this->belongsToMany(Team::class, Membership::class, 'user_id', 'team_id')
             ->using(Membership::class)
             ->withPivot(['role'])
             ->withTimestamps();
