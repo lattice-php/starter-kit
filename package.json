@@ -12,24 +12,24 @@
         "types:check": "tsc --noEmit"
     },
     "devDependencies": {
-        "@inertiajs/vite": "^3.11.0",
+        "@inertiajs/vite": "^3.12.0",
         "@tailwindcss/vite": "^4.3.5",
         "@types/node": "^26.6.6",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.2.1",
         "babel-plugin-react-compiler": "^1.0.0",
         "laravel-vite-plugin": "^3.2.1",
-        "oxfmt": "^0.77.0",
-        "oxlint": "^1.92.0",
-        "playwright": "~1.65.0",
+        "oxfmt": "^0.83.0",
+        "oxlint": "^1.98.0",
+        "playwright": "~1.66.1",
         "tailwindcss": "^4.3.3",
-        "typescript": "^7.0.2",
-        "vite": "^8.3.6"
+        "typescript": "^7.1.2",
+        "vite": "^8.4.4"
     },
     "dependencies": {
         "@fontsource-variable/instrument-sans": "^5.3.0",
-        "@inertiajs/react": "^3.11.0",
+        "@inertiajs/react": "^3.12.0",
         "@laravel/echo-react": "^2.6.3",
         "@laravel/passkeys": "^0.4.1",
         "@lattice-php/core": "^0.78.1",
